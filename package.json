@@ -1,0 +1,12 @@
+{
+  "name": "codomax-module-06-cloud-devops-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Codomax Module 06 Cloud & DevOps capstone: containerized task manager with managed authentication, database, CI/CD and monitoring.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check public/app.js && node --check test/server.test.js"
+  },
+  "engines": { "node": ">=22" }
+}
